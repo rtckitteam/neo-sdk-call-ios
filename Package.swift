@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "NeoSdkCall",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
@@ -14,10 +14,10 @@ let package = Package(
             name: "NeoSdkCall",
             targets: ["NeoSdkCall"]),
     ],
-    dependencies: [
+     dependencies: [
         .package(url: "https://github.com/socketio/socket.io-client-swift", .upToNextMinor(from: "16.1.1")),
-        .package(url: "https://github.com/stasel/WebRTC.git", branch: "latest"),
-        .package(url: "https://github.com/daltoniam/Starscream.git", exact: "4.0.8"),
+        .package(url: "https://github.com/stasel/WebRTC.git", exact: "158.0.0"),
+        .package(url: "https://github.com/daltoniam/Starscream.git", from: "4.0.6"),
         .package(url: "https://github.com/krzyzanowskim/CryptoSwift.git", exact: "1.8.4")
     ],
     targets: [
